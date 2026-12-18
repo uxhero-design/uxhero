@@ -14,6 +14,10 @@
         "https://github.com/uxhero-design",
         "https://www.youtube.com/@ux-hero",
         "https://www.youtube.com/@uxherodesign",
+        "https://www.instagram.com/the_uxhero/",
+        "https://www.threads.com/@the_uxhero",
+        "https://www.tiktok.com/@ux_hero",
+        "https://www.figma.com/@uxhero",
         "https://t.me/ux_hero"
       ],
       "knowsAbout": [
@@ -40,7 +44,10 @@
       "worksFor": { "@id": "https://uxhero.design/#org" },
       "sameAs": [
         "https://www.linkedin.com/in/dmitry-nikolaienko/",
-        "https://nikolaienko.com"
+        "https://nikolaienko.com",
+        "https://www.instagram.com/the_uxhero/",
+        "https://www.threads.com/@the_uxhero",
+        "https://www.figma.com/@uxhero"
       ]
     },
     {

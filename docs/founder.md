@@ -32,4 +32,10 @@ He directs the work with prompts; Claude Code writes, reviews and ships the code
 - Portfolio: <https://nikolaienko.com>
 - YouTube in English: <https://www.youtube.com/@uxherodesign>
 - YouTube in Ukrainian, with a live build every Thursday: <https://www.youtube.com/@ux-hero>
+- Instagram: <https://www.instagram.com/the_uxhero/>
+- Threads: <https://www.threads.com/@the_uxhero>
+- TikTok: <https://www.tiktok.com/@ux_hero>
+- Telegram channel: <https://t.me/ux_hero>
+- Figma Community: <https://www.figma.com/@uxhero>
+- GitHub: <https://github.com/uxhero-design>
 - About page: <https://uxhero.design/en/about>

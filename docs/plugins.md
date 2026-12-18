@@ -4,6 +4,8 @@
 
 UX Hero publishes four free Figma plugins. All of them work on the Figma Starter plan. Together they make one flow: a design system from one colour, screens drawn by Claude on those tokens, a check, and a dark theme from one script.
 
+All plugins in one place: <https://www.figma.com/@uxhero>
+
 ## Claude to Figma
 
 - **What it does:** draws a screen in Figma from a prompt to Claude. Layers come out named and bound to the variables of the file.

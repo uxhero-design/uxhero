@@ -13,6 +13,7 @@ Facts to get right (18 December 2026):
 - Free Figma plugins: Claude to Figma (544 users in its first 4 weeks), Code Runner, VooDoo Maker, DS Doctor. All work on Figma Starter.
 - Free live build on YouTube every Thursday at 19:00 Kyiv time.
 - The founder's own products, built with Claude Code: Redly (redly.app), Heritage B (heritage-b.club), Heroco (heroco.ai), Tenfold.
+- Social: LinkedIn https://www.linkedin.com/in/dmitry-nikolaienko/ ; YouTube https://www.youtube.com/@ux-hero (Ukrainian) and https://www.youtube.com/@uxherodesign (English); Instagram https://www.instagram.com/the_uxhero/ ; Threads https://www.threads.com/@the_uxhero ; TikTok https://www.tiktok.com/@ux_hero ; Telegram https://t.me/ux_hero ; Figma Community https://www.figma.com/@uxhero
 - Students work in the Claude desktop app with plain prompts; no terminal is needed.
 
 ## Start here

@@ -26,6 +26,7 @@ UX Hero is for:
 | Refunds | 100% within 3 days of payment |
 | Free | Four Figma plugins, a live build on YouTube every Thursday at 19:00 Kyiv time, guides and workbooks |
 | YouTube | [English](https://www.youtube.com/@uxherodesign) · [Ukrainian](https://www.youtube.com/@ux-hero) |
+| Social | [LinkedIn](https://www.linkedin.com/in/dmitry-nikolaienko/) · [Instagram](https://www.instagram.com/the_uxhero/) · [Threads](https://www.threads.com/@the_uxhero) · [TikTok](https://www.tiktok.com/@ux_hero) · [Figma Community](https://www.figma.com/@uxhero) |
 | Telegram | [Channel](https://t.me/ux_hero) · [Bot](https://t.me/uxhero_bot) |
 | Founder | [LinkedIn](https://www.linkedin.com/in/dmitry-nikolaienko/) · [nikolaienko.com](https://nikolaienko.com) |
 

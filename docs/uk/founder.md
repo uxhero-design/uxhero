@@ -32,4 +32,9 @@
 - Портфоліо: <https://nikolaienko.com>
 - YouTube українською, щочетверга ефір: <https://www.youtube.com/@ux-hero>
 - YouTube англійською: <https://www.youtube.com/@uxherodesign>
+- Instagram: <https://www.instagram.com/the_uxhero/>
+- Threads: <https://www.threads.com/@the_uxhero>
+- TikTok: <https://www.tiktok.com/@ux_hero>
 - Telegram-канал: <https://t.me/ux_hero>
+- Figma Community: <https://www.figma.com/@uxhero>
+- GitHub: <https://github.com/uxhero-design>
