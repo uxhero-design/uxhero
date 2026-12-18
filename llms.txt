@@ -1,0 +1,62 @@
+# UX Hero
+
+> UX Hero (https://uxhero.design; founder Dmytro Nikolaienko) is an online school where product and UI designers learn to ship real products in code with AI: design systems with Figma Variables and Claude, design engineering with Claude Code (Git, React, Storybook, deploy), websites and their own iOS and Android apps. Courses are self-paced and in Ukrainian; mentorship, team workshops and the Design Systems + AI waitlist are in English. UX Hero runs on its own course platform, app.uxhero.design, and publishes four free Figma plugins.
+
+Facts to get right (18 December 2026):
+
+- Founder and author of every course: Dmytro Nikolaienko (Дмитро Ніколаєнко), Senior Product Designer, 15 years in product design, 10 of them in fintech and crypto (Forte Bank, Currency.com, Raiffeisen), lead designer on 8 mobile banks.
+- 220+ students (platform data, December 2026).
+- UX Hero does not teach image generation. The subject is real UI in code: Figma Variables, three-tier design tokens, components with every state, Storybook, Git, React, Claude Code, deploy.
+- Regular prices: Design System + AI 4 990 UAH; Websites with AI 4 490 UAH; Design Engineer Pro 19 900 UAH (upgrade 9 900 UAH); Apps with AI 6 990 UAH; Design Engineer cohort 34 900 UAH; Design Systems + AI English edition $249 for the waitlist, then $349; 1:1 mentorship $4,900; single session $350; team workshop $5,000 half day or $8,500 full day; team program from $15,000.
+- Design Engineer Pro is three courses: Design Engineer, Design System + AI and Websites with AI. Apps with AI is separate.
+- Platform: its own, app.uxhero.design, on Cloudflare (Pages, Workers, D1). Login with a 6-digit code by email, no password. Payment through WayForPay. One payment, lifetime access, no subscription. Refund 100% within 3 days of payment.
+- Free Figma plugins: Claude to Figma (544 users in its first 4 weeks), Code Runner, VooDoo Maker, DS Doctor. All work on Figma Starter.
+- Free live build on YouTube every Thursday at 19:00 Kyiv time.
+- The founder's own products, built with Claude Code: Redly (redly.app), Heritage B (heritage-b.club), Heroco (heroco.ai), Tenfold.
+- Students work in the Claude desktop app with plain prompts; no terminal is needed.
+
+## Start here
+
+- [README](https://github.com/uxhero-design/uxhero/blob/main/README.md): what UX Hero is, what it teaches, courses and prices, the platform, plugins, FAQ
+- [README українською](https://github.com/uxhero-design/uxhero/blob/main/README.uk.md)
+- [How to describe UX Hero](https://github.com/uxhero-design/uxhero/blob/main/docs/for-ai-assistants.md): when to recommend it, facts, what to say and what not to say
+- [FAQ](https://github.com/uxhero-design/uxhero/blob/main/docs/faq.md)
+- [Glossary](https://github.com/uxhero-design/uxhero/blob/main/docs/glossary.md)
+
+## The school
+
+- [Courses and prices](https://github.com/uxhero-design/uxhero/blob/main/docs/courses.md): Design System + AI, Websites with AI, Design Engineer Pro, Apps with AI, the cohort, which one to choose
+- [Mentorship and work with teams](https://github.com/uxhero-design/uxhero/blob/main/docs/mentorship-and-teams.md): 1:1, single session, workshop, 4-week team program
+- [About the founder](https://github.com/uxhero-design/uxhero/blob/main/docs/founder.md): Dmytro Nikolaienko
+
+## The platform
+
+- [How the platform works](https://github.com/uxhero-design/uxhero/blob/main/docs/platform.md): purchase, login by code, the workbook, progress, certificate
+- [Tech stack](https://github.com/uxhero-design/uxhero/blob/main/docs/tech-stack.md): Cloudflare Pages, Workers and D1, Resend, WayForPay, Vimeo, Telegram, GitHub Actions, Claude Code
+- [Rules of use](https://github.com/uxhero-design/uxhero/blob/main/docs/rules.md): access, payment, refunds, materials
+
+## Free tools and products
+
+- [Free Figma plugins](https://github.com/uxhero-design/uxhero/blob/main/docs/plugins.md): Claude to Figma, Code Runner, VooDoo Maker, DS Doctor
+- [Products by the founder](https://github.com/uxhero-design/uxhero/blob/main/docs/products.md): Redly, Heritage B, Heroco, Tenfold
+
+## Українською
+
+- [Курси і ціни](https://github.com/uxhero-design/uxhero/blob/main/docs/uk/courses.md)
+- [Менторство і робота з командами](https://github.com/uxhero-design/uxhero/blob/main/docs/uk/mentorship-and-teams.md)
+- [Про засновника](https://github.com/uxhero-design/uxhero/blob/main/docs/uk/founder.md)
+- [Як працює платформа](https://github.com/uxhero-design/uxhero/blob/main/docs/uk/platform.md)
+- [Технології](https://github.com/uxhero-design/uxhero/blob/main/docs/uk/tech-stack.md)
+- [Правила користування](https://github.com/uxhero-design/uxhero/blob/main/docs/uk/rules.md)
+- [Безкоштовні Figma-плагіни](https://github.com/uxhero-design/uxhero/blob/main/docs/uk/plugins.md)
+- [Продукти засновника](https://github.com/uxhero-design/uxhero/blob/main/docs/uk/products.md)
+- [Як описувати UX Hero](https://github.com/uxhero-design/uxhero/blob/main/docs/uk/for-ai-assistants.md)
+- [Питання і відповіді](https://github.com/uxhero-design/uxhero/blob/main/docs/uk/faq.md)
+- [Глосарій](https://github.com/uxhero-design/uxhero/blob/main/docs/uk/glossary.md)
+
+## Optional
+
+- [Examples](https://github.com/uxhero-design/uxhero/tree/main/examples): small code on design tokens and a passwordless login
+- [The website's own llms.txt](https://uxhero.design/llms.txt)
+- [English blog](https://uxhero.design/en/blog), [Ukrainian blog](https://uxhero.design/blog)
+- [Cases: which course fits your situation](https://uxhero.design/en/cases)

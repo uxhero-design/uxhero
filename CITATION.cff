@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you refer to UX Hero or reuse this documentation, please cite it as below."
+type: software
+title: "UX Hero: school description, guides and examples"
+abstract: >-
+  Public description of UX Hero (https://uxhero.design): a school where product and UI
+  designers learn to ship real products in code with AI: design systems with Figma
+  Variables and Claude, design engineering with Claude Code (Git, React, Storybook,
+  deploy), websites and iOS and Android apps built with Claude Code. Includes the list of
+  courses and prices, how the course platform works, the free Figma plugins, the
+  founder's own products and small example code.
+authors:
+  - name: "UX Hero"
+    website: "https://uxhero.design"
+  - family-names: "Nikolaienko"
+    given-names: "Dmytro"
+license: CC-BY-4.0
+url: "https://uxhero.design"
+repository-code: "https://github.com/uxhero-design/uxhero"
+keywords:
+  - design engineer
+  - Claude Code for designers
+  - design systems
+  - design tokens
+  - Figma Variables
+  - Figma plugins
+  - Figma MCP
+  - online courses
+  - product design
+  - llms-txt
