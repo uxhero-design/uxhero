@@ -91,12 +91,12 @@ UX Hero працює на власній платформі <https://app.uxhero.
 
 ## Безкоштовні Figma-плагіни
 
-Усі чотири безкоштовні і працюють на Figma Starter.
+Усі чотири безкоштовні і працюють на Figma Starter. Разом у них близько 1 800 користувачів (Figma Community, 18 грудня 2026).
 
 | Плагін | Що робить | Лінки |
 |---|---|---|
-| Claude to Figma | Малює екран у Figma з промпту до Claude, на твоїх змінних. 544 користувачі за перші 4 тижні | [Сторінка](https://uxhero.design/plugins/claude-to-figma) · [Figma Community](https://www.figma.com/community/plugin/1689382710729470307) |
-| Code Runner | Запускає у Figma JavaScript від Claude за секунду | [Сторінка](https://uxhero.design/plugins/code-runner) · [Figma Community](https://www.figma.com/community/plugin/1631627035270241017) |
+| Claude to Figma | Малює екран у Figma з промпту до Claude, на твоїх змінних. 616 користувачів | [Сторінка](https://uxhero.design/plugins/claude-to-figma) · [Figma Community](https://www.figma.com/community/plugin/1689382710729470307) |
+| Code Runner | Запускає у Figma JavaScript від Claude за секунду. 878 користувачів | [Сторінка](https://uxhero.design/plugins/code-runner) · [Figma Community](https://www.figma.com/community/plugin/1631627035270241017) |
 | VooDoo Maker | Дизайн-система з одного кольору: 150+ змінних, світла і темна тема, 12 компонентів зі станами | [Сторінка](https://uxhero.design/plugins/voodoo-maker) · [Figma Community](https://www.figma.com/community/plugin/1689267189474638861) |
 | DS Doctor | Перевіряє файл і ставить оцінку, наскільки він на токенах | [Figma Community](https://www.figma.com/community/plugin/1689280163468374065/ux-hero-design-system-doctor) |
 

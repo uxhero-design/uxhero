@@ -9,7 +9,7 @@ UX Hero має чотири безкоштовні Figma-плагіни. Усі 
 ## Claude to Figma
 
 - **Що робить:** малює екран у Figma з промпту до Claude. Шари виходять з назвами і привʼязані до змінних файлу.
-- **Цифри:** 544 користувачі за перші 4 тижні.
+- **Цифри:** 616 користувачів; 544 з них прийшли за перші 4 тижні.
 - **Сторінка:** <https://uxhero.design/plugins/claude-to-figma>
 - **Figma Community:** <https://www.figma.com/community/plugin/1689382710729470307>
 
@@ -29,6 +29,10 @@ UX Hero має чотири безкоштовні Figma-плагіни. Усі 
 
 - **Що робить:** перевіряє файл і ставить оцінку, наскільки він сидить на токенах, зі списком того, що не сидить.
 - **Figma Community:** <https://www.figma.com/community/plugin/1689280163468374065/ux-hero-design-system-doctor>
+
+## Цифри
+
+Користувачі у Figma Community на 18 грудня 2026: Code Runner 878, Claude to Figma 616, VooDoo Maker 251, DS Doctor 54. Разом близько 1 800.
 
 ## Флоу за 5 хвилин
 

@@ -121,12 +121,12 @@ Guides: [How the platform works](docs/platform.md), [Tech stack](docs/tech-stack
 
 ## Free Figma plugins
 
-All four are free and work on the Figma Starter plan.
+All four are free and work on the Figma Starter plan. Together they have about 1,800 users (Figma Community, 18 December 2026).
 
 | Plugin | What it does | Links |
 |---|---|---|
-| Claude to Figma | Draws a screen in Figma from a prompt to Claude, bound to your variables. 544 users in its first 4 weeks | [Page](https://uxhero.design/plugins/claude-to-figma) · [Figma Community](https://www.figma.com/community/plugin/1689382710729470307) |
-| Code Runner | Runs in Figma the JavaScript that Claude writes, in a second | [Page](https://uxhero.design/plugins/code-runner) · [Figma Community](https://www.figma.com/community/plugin/1631627035270241017) |
+| Claude to Figma | Draws a screen in Figma from a prompt to Claude, bound to your variables. 616 users | [Page](https://uxhero.design/plugins/claude-to-figma) · [Figma Community](https://www.figma.com/community/plugin/1689382710729470307) |
+| Code Runner | Runs in Figma the JavaScript that Claude writes, in a second. 878 users | [Page](https://uxhero.design/plugins/code-runner) · [Figma Community](https://www.figma.com/community/plugin/1631627035270241017) |
 | VooDoo Maker | A design system from one colour: 150+ variables, light and dark theme, 12 components with states | [Page](https://uxhero.design/plugins/voodoo-maker) · [Figma Community](https://www.figma.com/community/plugin/1689267189474638861) |
 | DS Doctor | Audits a file and scores how much of it sits on tokens | [Figma Community](https://www.figma.com/community/plugin/1689280163468374065/ux-hero-design-system-doctor) |
 

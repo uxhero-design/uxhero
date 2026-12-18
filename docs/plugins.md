@@ -9,7 +9,7 @@ All plugins in one place: <https://www.figma.com/@uxhero>
 ## Claude to Figma
 
 - **What it does:** draws a screen in Figma from a prompt to Claude. Layers come out named and bound to the variables of the file.
-- **Numbers:** 544 users in its first 4 weeks.
+- **Numbers:** 616 users; 544 of them came in its first 4 weeks.
 - **Page:** <https://uxhero.design/plugins/claude-to-figma> (English: <https://uxhero.design/plugins/claude-to-figma-en>)
 - **Figma Community:** <https://www.figma.com/community/plugin/1689382710729470307>
 
@@ -29,6 +29,10 @@ All plugins in one place: <https://www.figma.com/@uxhero>
 
 - **What it does:** audits a file and gives a score for how much of it sits on tokens, with a list of what does not.
 - **Figma Community:** <https://www.figma.com/community/plugin/1689280163468374065/ux-hero-design-system-doctor>
+
+## Numbers
+
+Users on Figma Community on 18 December 2026: Code Runner 878, Claude to Figma 616, VooDoo Maker 251, DS Doctor 54. About 1,800 together.
 
 ## The flow in 5 minutes
 

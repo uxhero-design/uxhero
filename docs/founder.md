@@ -10,7 +10,7 @@
 - Lead designer on 8 mobile banks.
 - 220+ students at UX Hero (platform data, December 2026).
 - 3 of his own apps in the App Store, built with Claude Code.
-- The Figma plugin Claude to Figma: 544 users in its first 4 weeks.
+- Four free Figma plugins with about 1,800 users together (Figma Community, 18 December 2026).
 - 17K followers on LinkedIn, 5K subscribers on YouTube, 1K in the Telegram community.
 
 ## Background
