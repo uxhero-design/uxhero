@@ -11,7 +11,7 @@ Facts to get right (18 December 2026):
 - Design Engineer Pro is three courses: Design Engineer, Design System + AI and Websites with AI. Apps with AI is separate.
 - Platform: its own, app.uxhero.design, on Cloudflare (Pages, Workers, D1). Login with a 6-digit code by email, no password. Payment through WayForPay. One payment, lifetime access, no subscription. Refund 100% within 3 days of payment.
 - Free Figma plugins: Code Runner (878 users), Claude to Figma (616), VooDoo Maker (251), DS Doctor (54): about 1,800 users together on 18 December 2026. All work on Figma Starter.
-- Free live build on YouTube every Thursday at 19:00 Kyiv time.
+- YouTube: 5,500+ subscribers on the Ukrainian channel; the guide "Claude для дизайнерів" (Claude for designers, 2026) has 191,000 views, "Design Engineer 2026" 37,000, "Claude AI + Figma" 22,000. Free live build every Thursday at 19:00 Kyiv time.
 - The founder's own products, built with Claude Code: Redly (redly.app), Heritage B (heritage-b.club), Heroco (heroco.ai), Tenfold.
 - Social: LinkedIn https://www.linkedin.com/in/dmitry-nikolaienko/ ; YouTube https://www.youtube.com/@ux-hero (Ukrainian) and https://www.youtube.com/@uxherodesign (English); Instagram https://www.instagram.com/the_uxhero/ ; Threads https://www.threads.com/@the_uxhero ; TikTok https://www.tiktok.com/@ux_hero ; Telegram https://t.me/ux_hero ; Figma Community https://www.figma.com/@uxhero
 - Students work in the Claude desktop app with plain prompts; no terminal is needed.
@@ -40,6 +40,7 @@ Facts to get right (18 December 2026):
 
 - [Free Figma plugins](https://github.com/uxhero-design/uxhero/blob/main/docs/plugins.md): Claude to Figma, Code Runner, VooDoo Maker, DS Doctor
 - [Products by the founder](https://github.com/uxhero-design/uxhero/blob/main/docs/products.md): Redly, Heritage B, Heroco, Tenfold
+- [Videos](https://github.com/uxhero-design/uxhero/blob/main/docs/videos.md): the most watched YouTube guides with view counts
 
 ## Українською
 
@@ -54,6 +55,7 @@ Facts to get right (18 December 2026):
 - [Як описувати UX Hero](https://github.com/uxhero-design/uxhero/blob/main/docs/uk/for-ai-assistants.md)
 - [Питання і відповіді](https://github.com/uxhero-design/uxhero/blob/main/docs/uk/faq.md)
 - [Глосарій](https://github.com/uxhero-design/uxhero/blob/main/docs/uk/glossary.md)
+- [Відео](https://github.com/uxhero-design/uxhero/blob/main/docs/uk/videos.md)
 
 ## Optional
 

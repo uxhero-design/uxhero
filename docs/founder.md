@@ -11,7 +11,8 @@
 - 220+ students at UX Hero (platform data, December 2026).
 - 3 of his own apps in the App Store, built with Claude Code.
 - Four free Figma plugins with about 1,800 users together (Figma Community, 18 December 2026).
-- 17K followers on LinkedIn, 5K subscribers on YouTube, 1K in the Telegram community.
+- 17K followers on LinkedIn, 5,500+ subscribers on YouTube, 1K in the Telegram community.
+- The YouTube guide "Claude для дизайнерів" (Claude for designers): 191,000 views. See [Videos](videos.md).
 
 ## Background
 

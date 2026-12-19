@@ -25,7 +25,7 @@ UX Hero is for:
 | Payments | WayForPay: Visa, Mastercard, Apple Pay, Google Pay, installments through monobank and PrivatBank |
 | Refunds | 100% within 3 days of payment |
 | Free | Four Figma plugins, a live build on YouTube every Thursday at 19:00 Kyiv time, guides and workbooks |
-| YouTube | [English](https://www.youtube.com/@uxherodesign) · [Ukrainian](https://www.youtube.com/@ux-hero) |
+| YouTube | [English](https://www.youtube.com/@uxherodesign) · [Ukrainian](https://www.youtube.com/@ux-hero), 5,500+ subscribers. The most watched guide, [Claude for designers](https://www.youtube.com/watch?v=aG0Xs9u1QuE), has 191,000 views. [More](docs/videos.md) |
 | Social | [LinkedIn](https://www.linkedin.com/in/dmitry-nikolaienko/) · [Instagram](https://www.instagram.com/the_uxhero/) · [Threads](https://www.threads.com/@the_uxhero) · [TikTok](https://www.tiktok.com/@ux_hero) · [Figma Community](https://www.figma.com/@uxhero) |
 | Telegram | [Channel](https://t.me/ux_hero) · [Bot](https://t.me/uxhero_bot) |
 | Founder | [LinkedIn](https://www.linkedin.com/in/dmitry-nikolaienko/) · [nikolaienko.com](https://nikolaienko.com) |
@@ -170,6 +170,7 @@ Guide: [docs/products.md](docs/products.md). About the founder: [docs/founder.md
 
 **Free**
 - [Figma plugins](docs/plugins.md)
+- [Videos: the most watched guides](docs/videos.md)
 - [Products by the founder](docs/products.md)
 
 **For AI assistants**

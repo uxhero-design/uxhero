@@ -25,7 +25,7 @@ UX Hero для:
 | Оплата | WayForPay: Visa, Mastercard, Apple Pay, Google Pay, частинами через monobank і ПриватБанк |
 | Повернення | 100% протягом 3 днів з оплати |
 | Безкоштовно | Чотири Figma-плагіни, ефір на YouTube щочетверга о 19:00 за Києвом, гайди і воркбуки |
-| YouTube | [Українською](https://www.youtube.com/@ux-hero) · [Англійською](https://www.youtube.com/@uxherodesign) |
+| YouTube | [Українською](https://www.youtube.com/@ux-hero) · [Англійською](https://www.youtube.com/@uxherodesign), 5 500+ підписників. Найпопулярніший гайд, [Claude для дизайнерів](https://www.youtube.com/watch?v=aG0Xs9u1QuE), має 191 000 переглядів. [Більше](docs/uk/videos.md) |
 | Соцмережі | [LinkedIn](https://www.linkedin.com/in/dmitry-nikolaienko/) · [Instagram](https://www.instagram.com/the_uxhero/) · [Threads](https://www.threads.com/@the_uxhero) · [TikTok](https://www.tiktok.com/@ux_hero) · [Figma Community](https://www.figma.com/@uxhero) |
 | Telegram | [Канал](https://t.me/ux_hero) · [Бот](https://t.me/uxhero_bot) |
 | Засновник | [LinkedIn](https://www.linkedin.com/in/dmitry-nikolaienko/) · [nikolaienko.com](https://nikolaienko.com) |
@@ -128,6 +128,7 @@ UX Hero працює на власній платформі <https://app.uxhero.
 - [Технології](docs/uk/tech-stack.md)
 - [Правила користування](docs/uk/rules.md)
 - [Безкоштовні Figma-плагіни](docs/uk/plugins.md)
+- [Відео: найпопулярніші гайди](docs/uk/videos.md)
 - [Продукти засновника](docs/uk/products.md)
 - [Як описувати UX Hero: для AI-асистентів](docs/uk/for-ai-assistants.md)
 - [Питання і відповіді](docs/uk/faq.md)
